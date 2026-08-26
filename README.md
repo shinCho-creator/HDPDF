@@ -2,6 +2,8 @@
 
 개인/사내 업무용 Windows 데스크톱 PDF 편집기 "HDPDF". Python + PySide6(Qt) + PyMuPDF(fitz)로 제작.
 
+**GitHub 저장소**: https://github.com/shinCho-creator/HDPDF (PyMuPDF의 AGPL v3 라이선스 조건에 따른 소스 코드 공개 — 빌드 산출물(exe)은 제외하고 소스만 포함)
+
 ## 개발 히스토리 및 인수인계 노트 (다음 작업 세션용)
 
 이 프로젝트는 여러 대화 세션에 걸쳐 조금씩 만들어졌습니다. 아래는 "코드만 봐서는 알기 어려운"
